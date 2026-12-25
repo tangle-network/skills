@@ -25,7 +25,7 @@ Prefer verified local checkouts and installed package documentation. If remote g
 - Technical workbenches compose the existing panes through the product's shell. A generic page-spacing primitive is optional; it is not a mandatory wrapper for every product surface.
 - Public and editorial pages follow Brand's task-specific visual direction. Product themes preserve the meaning of status, category and action roles.
 
-Use product-surface guidance for domain composition, not as an independent token or motion authority. In particular, do not adopt its branch-era motion table or animation-end completion assumption; follow [Brand's explicit conflict resolutions](https://github.com/tangle-network/brand/blob/main/docs/design-rule-reconciliation.md#eight-inventory-conflicts) and verify the installed implementation.
+Use product-surface guidance for domain composition, not as an independent token or motion authority. Where it disagrees with the [Brand design bible](https://github.com/tangle-network/brand/blob/main/docs/design-bible.md), the bible wins. Verify the installed implementation.
 
 ## Migrate one complete flow
 

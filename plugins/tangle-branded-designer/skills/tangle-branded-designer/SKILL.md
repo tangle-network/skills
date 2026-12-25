@@ -9,11 +9,11 @@ Use this entrypoint for Tangle product and marketing design. Brand owns the desi
 
 ## Read the current owners
 
-1. Read the [Brand design bible](https://github.com/tangle-network/brand/blob/main/docs/design-bible.md) for identity, copy, visual grammar, interaction, motion and acceptance.
+1. Read the [Brand design bible](https://github.com/tangle-network/brand/blob/main/docs/design-bible.md) for how to decide what a page looks like, and the [copy bible](https://github.com/tangle-network/brand/blob/main/docs/copy-bible.md) for its words.
 2. Follow its [implementation contracts](https://github.com/tangle-network/brand/blob/main/docs/brand-guidelines.md) for themes, semantic tokens and shared component ownership.
 3. For product UI, read the [UI ownership and composition guide](https://github.com/tangle-network/sandbox-ui/blob/main/UI-DIRECTION.md) and the relevant [product surface](https://github.com/tangle-network/agent-app/blob/main/docs/product-surfaces.md). Confirm APIs against the installed package's exports and types.
 
-Use product-surface guidance for domain composition, not as an independent token or motion authority. In particular, do not adopt its branch-era motion table or animation-end completion assumption; follow [Brand's explicit conflict resolutions](https://github.com/tangle-network/brand/blob/main/docs/design-rule-reconciliation.md#eight-inventory-conflicts) and verify the installed implementation.
+Use product-surface guidance for domain composition, not as an independent token or motion authority. Where it disagrees with the [Brand design bible](https://github.com/tangle-network/brand/blob/main/docs/design-bible.md), the bible wins. Verify the installed implementation.
 
 Use a verified local checkout of these sources when available; record its revision. If remote sources are unavailable, use the project's pinned or already-reviewed local guidance and existing components. Report missing authority and defer new brand decisions rather than inventing a replacement palette or blocking unrelated source inspection.
 
@@ -27,7 +27,7 @@ For an existing surface, capture the real flow's desktop and phone baseline befo
 
 For a new agent product, inspect the current [maintained starter](https://github.com/tangle-network/agent-app/blob/main/create-agent-app/README.md) and [default workspace](https://github.com/tangle-network/agent-app/blob/main/examples/default-workspace.md). Start from the supported shared composition; do not rebuild its shell, composer, pickers or primitives.
 
-For a major redesign, follow the bible's direction-comparison and approval requirements using the same real task and content. Small corrections keep the established direction. An available product-design skill can supply inspection and prototyping methods; it does not override Brand.
+For a new page, compare rival designs on the same real task and content. Small corrections keep the established direction. An available product-design skill can supply inspection and prototyping methods; it does not override Brand.
 
 ## Implement at the owner
 
@@ -39,6 +39,6 @@ Use real product output for proof. Keep illustrative concepts clearly identified
 
 Exercise the real changed flow at desktop and phone widths, in supported themes, with keyboard and relevant reduced-motion behavior. Include meaningful pending, empty, error and recovery states. For an artifact flow, open, use and reopen the actual result; a chat claim or filename is not proof of saved content.
 
-Inspect screenshots for static changes and interaction recordings for changed behavior. Follow the [Brand evidence contract](https://github.com/tangle-network/brand/blob/main/docs/design-evidence-contract.md): functional assertions, independent craft review and target-user results remain separate. A build, Storybook catalog or drift pass cannot establish exceptional UX.
+Inspect screenshots for static changes and interaction recordings for changed behavior. Follow the [Brand evidence contract](https://github.com/tangle-network/brand/blob/main/docs/design-evidence-contract.md), and say what you did not check. A build, Storybook catalog or drift pass cannot establish exceptional UX.
 
 Report source and installed versions, the decision, changed owners, rendered evidence, tested states and unresolved limits. Verify the served revision and live flow when deployment is in scope; keep unrun proof explicit.
